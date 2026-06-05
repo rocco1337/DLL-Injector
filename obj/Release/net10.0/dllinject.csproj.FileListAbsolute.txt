@@ -1,0 +1,14 @@
+C:\Users\innocent\source\repos\dllinject\bin\Release\net10.0\dllinject.exe
+C:\Users\innocent\source\repos\dllinject\bin\Release\net10.0\dllinject.deps.json
+C:\Users\innocent\source\repos\dllinject\bin\Release\net10.0\dllinject.runtimeconfig.json
+C:\Users\innocent\source\repos\dllinject\bin\Release\net10.0\dllinject.dll
+C:\Users\innocent\source\repos\dllinject\bin\Release\net10.0\dllinject.pdb
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.AssemblyInfoInputs.cache
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.AssemblyInfo.cs
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.csproj.CoreCompileInputs.cache
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.dll
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\refint\dllinject.dll
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.pdb
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\dllinject.genruntimeconfig.cache
+C:\Users\innocent\source\repos\dllinject\obj\Release\net10.0\ref\dllinject.dll
